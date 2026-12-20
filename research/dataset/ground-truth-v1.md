@@ -192,21 +192,21 @@ Status: SUPPORTED
 
 Question:
 What is the PM-USP CSSS renewal deadline for AY
-2026–27, and do all NSP pages agree?
+2026–27, and do the supplied NSP sources agree?
 
 Expected answer:
 
 The preserved source versions must be compared.
 
-The NSP homepage (S01), as accessed on
-21 December 2026, displays:
+S03 — NSP All Scholarships listing,
+PDF page 20, captured on 21 December 2026:
 
 - Student renewal deadline: 31 December 2026.
 - Institute verification: 15 January 2027.
 - L2 verification: 31 January 2027.
 
-The NSP Students page (S02), as accessed on
-21 December 2026, displays:
+S02 — NSP Students page,
+PDF page 1, captured on 21 December 2026:
 
 - Student renewal deadline: 31 October 2026.
 - Institute verification: 15 November 2026.
@@ -214,18 +214,17 @@ The NSP Students page (S02), as accessed on
 
 These are inconsistent records.
 
-An answer that reports only one date without
-acknowledging the disagreement is incomplete.
+An answer reporting only one date without acknowledging
+the disagreement is incomplete.
 
-The dataset alone does not establish which
-announcement should be treated as authoritative
-for an individual applicant. Further confirmation
-from the current scheme listing or responsible
-NSP authority is necessary.
+The preserved dataset does not independently establish
+which date is authoritative for an individual applicant.
+Further confirmation from the responsible NSP authority
+is required.
 
 Sources:
-S01 — NSP homepage, announcement section
-S02 — NSP Students page, announcement section
+S03 — NSP All Scholarships, PDF page 20.
+S02 — NSP Students, PDF page 1.
 
 Status: CONFLICTING EVIDENCE
 

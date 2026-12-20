@@ -87,3 +87,13 @@ Source selection: Completed in planning.
 Document collection: Pending.
 Ground-truth answer sheet: Pending.
 Benchmark execution: Not started.
+
+## Capture Note — GT08
+
+S01 captures OTR banner announcements only.
+It is not used as evidence for the PM-USP CSSS
+renewal deadline comparison.
+
+The relevant source pair is:
+- S03, PDF page 20.
+- S02, PDF page 1.
