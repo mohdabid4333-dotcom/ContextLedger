@@ -56,8 +56,9 @@ S08: https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf
 
 ## Known Research Consideration
 
-The NSP Students page and the NSP homepage
-display different PM-USP CSSS renewal deadlines.
+The NSP Students page (S02, PDF page 1) and the NSP All Scholarships
+listing (S03, PDF page 20) display different PM-USP CSSS renewal and
+verification timelines.
 
 This is a potential information inconsistency.
 Both sources must be retained and evaluated.
@@ -84,9 +85,9 @@ The benchmark should distinguish:
 ## Research Status
 
 Source selection: Completed in planning.
-Document collection: Pending.
-Ground-truth answer sheet: Pending.
-Benchmark execution: Not started.
+Document collection: Completed (S01–S08 saved locally).
+Ground-truth answer sheet: Completed (verified against local PDFs).
+Benchmark execution: In progress (preparing IRYS-P01).
 
 ## Capture Note — GT08
 
