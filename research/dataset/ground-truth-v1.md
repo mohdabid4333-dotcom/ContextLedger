@@ -331,5 +331,4 @@ No AI benchmark runs have been conducted yet.
 ==================================================
 
 **Ground-truth version:** 1.0
-**Next status:** Local source verification completed.
-Benchmark execution pending.
+**Next status:** Local source verification completed. Benchmark execution pending.
