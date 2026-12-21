@@ -1,8 +1,8 @@
 run_id,accuracy_0_to_5,citation_correctness_0_to_5,completeness_0_to_5,cross_document_reasoning_0_to_5,contradiction_handling_0_to_5,context_retention_0_to_5,uncertainty_handling_0_to_5,weighted_total_100,evaluator_notes
 IRYS-P01,,4.23,,,,N/A,,,"10 supported; 2 partial; 1 wrong page; 0 unsupported. Citation contribution 16.92/20. Other scores pending."
-IRYS-P02,,,,,,,,,
-IRYS-P03,,,,,,,,,
-IRYS-P04,,,,,,,,,
+IRYS-P02,,4.69,,,,,,,Citation correctness only (4.69/5); other dimensions and weighted total pending.
+IRYS-P03,,5.00,,,,,,,Citation correctness only (5.00/5); 12/12 supported; two completeness gaps noted; other dimensions and weighted total pending.
+IRYS-P04,,5.00,,,,,,,Citation correctness only (5.00/5); 15/15 supported; committed in b662ae8; other dimensions and weighted total pending.
 IRYS-P05,,,,,,,,,
 IRYS-P06,,,,,,,,,
 CHATGPT-P01,,,,,,,,,
