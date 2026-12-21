@@ -232,11 +232,6 @@ research conclusions.
 
 All findings will be reported transparently.
 
----
-
-**Research status:** Protocol drafted.  
-**Next milestone:** Dataset selection and ground-truth preparation.
-
 ## 14. Citation Scoring Convention
 
 Citation scoring is performed at the level of each
@@ -274,3 +269,9 @@ all applicable criteria have been evaluated.
 
 Any excluded criteria and the applicable weight
 must be documented.
+
+---
+
+**Research status:** Dataset, ground truth and experiment
+protocol finalized. Benchmark execution in progress.  
+**Next milestone:** Complete remaining benchmark runs (P02–P06 across Irys, ChatGPT, and Gemini) and comparative analysis.
