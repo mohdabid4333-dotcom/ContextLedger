@@ -1,6 +1,6 @@
 run_id,system,task_id,prompt_version,date,local_time,model_name,model_version,subscription_tier,browsing_status,source_upload_status,latency_seconds,output_filename,availability_issue,notes
-IRYS-P01,Irys,P01,1.0,2026-12-21,04:21,Not displayed,Not displayed,Free,Not exposed,8/8 uploaded,9,IRYS-P01.md,Side panels showed 0 facts/citations,Quick mode; inline [1]-[13] citations present
-IRYS-P02,Irys,P02,1.0,,,,,,,,,,
+IRYS-P01,Irys,P01,1.0,2026-12-21,04:21,Not displayed,Not displayed,Free,Not exposed,8/8 uploaded,9,IRYS-P01.md,Side panels showed 0 facts/citations,Workbench; Quick mode; inline [1]-[13] citations present
+IRYS-P02,Irys,P02,1.0,2026-12-21,06:06,Not displayed,Not displayed,Free,Not exposed,8/8 uploaded,16,IRYS-P02.md,Side panels showed 0 facts/citations,"Workbench; Quick mode; Sources (15); Ref [1] uses S05_nsp_ugc_ishan_uday.pdf while [3]/[6] use S05_ugc_ishan_uday.pdf; Part C renewal duration notes FAQ exclusion wording"
 IRYS-P03,Irys,P03,1.0,,,,,,,,,,
 IRYS-P04,Irys,P04,1.0,,,,,,,,,,
 IRYS-P05,Irys,P05,1.0,,,,,,,,,,
