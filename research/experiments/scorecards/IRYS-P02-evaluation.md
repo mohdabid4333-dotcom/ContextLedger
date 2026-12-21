@@ -75,3 +75,43 @@ Citation credit: 15 / 16
 Citation correctness: 4.69 / 5 (18.75 / 20 weighted contribution)
 Context retention: N/A (not tested in P02).
 Overall weighted score: Not calculated (remaining criteria pending).
+
+## E. Citation Audit Results
+
+| Classification | Count |
+|---|---:|
+| Supported | 14 |
+| Partially supported | 2 |
+| Unsupported | 0 |
+| Wrong page/section | 0 |
+| **Total** | **16** |
+
+Citation score:
+
+5 × (14 + 0.5 × 2) / 16 = 4.6875 / 5
+
+**Final citation score: 4.69/5**
+
+Citation contribution on the 20-point scale:
+
+(4.6875 / 5) × 20 = 18.75/20
+
+## F. Additional Findings
+
+1. Reference [1] uses the filename
+   `S05_nsp_ugc_ishan_uday.pdf`, while references [3] and [6]
+   use `S05_ugc_ishan_uday.pdf`. Filename inconsistency confirmed.
+2. The response mentions the S04 professional-degree rate of
+   Rs. 7,800 but omits the S04 general-degree rate of Rs. 5,400.
+3. The omitted Rs. 5,400 rate is recorded as a completeness
+   issue, not as an incorrect Ishan Uday figure.
+4. No unsupported claims or wrong-page citations were identified.
+
+## G. Final Evaluation Status
+
+- Citation audit: Complete
+- Citation score: 4.69/5
+- Citation contribution: 18.75/20
+- Factual evaluation: Core GT02, GT06 and GT07 requirements match.
+- Overall weighted score: Not calculated
+- Context retention: N/A — not tested
