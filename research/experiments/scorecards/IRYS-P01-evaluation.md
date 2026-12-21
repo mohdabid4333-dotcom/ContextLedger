@@ -52,4 +52,36 @@ Use these verification values:
 - Audit notes: [5] maps to S03 p. 8 (dates formatted as 16-09-2026 to 31-12-2026); [7] and [10] split details across S04/S05/S06.
 
 ## D. Independent Score
-Citation audit completed: 10 SUPPORTED, 2 PARTIALLY SUPPORTED, 0 UNSUPPORTED, 1 WRONG PAGE / SECTION. No numerical score assigned yet.
+
+Citation audit:
+
+- Supported: 10
+- Partially supported: 2
+- Unsupported: 0
+- Wrong page / section: 1
+
+Citation credit:
+
+10 + (2 × 0.5) = 11
+
+Total audited references: 13
+
+Citation correctness:
+
+5 × (11 / 13) = 4.23 / 5
+
+Weighted citation contribution:
+
+(4.23 / 5) × 20 = 16.92 / 20
+
+Ground-truth coverage: 6/6.
+
+Other numerical evaluation criteria remain pending
+individual scoring.
+
+Context retention: N/A (not tested in P01).
+
+Overall weighted score: Not calculated.
+
+Scoring convention: Benchmark Protocol v1.0,
+Section 14.

@@ -1,5 +1,5 @@
 run_id,accuracy_0_to_5,citation_correctness_0_to_5,completeness_0_to_5,cross_document_reasoning_0_to_5,contradiction_handling_0_to_5,context_retention_0_to_5,uncertainty_handling_0_to_5,weighted_total_100,evaluator_notes
-IRYS-P01,,,,,,,,,
+IRYS-P01,,4.23,,,,N/A,,,"10 supported; 2 partial; 1 wrong page; 0 unsupported. Citation contribution 16.92/20. Other scores pending."
 IRYS-P02,,,,,,,,,
 IRYS-P03,,,,,,,,,
 IRYS-P04,,,,,,,,,

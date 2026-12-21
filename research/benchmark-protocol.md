@@ -236,3 +236,41 @@ All findings will be reported transparently.
 
 **Research status:** Protocol drafted.  
 **Next milestone:** Dataset selection and ground-truth preparation.
+
+## 14. Citation Scoring Convention
+
+Citation scoring is performed at the level of each
+numbered reference entry.
+
+Each numbered reference carries equal weight.
+
+Credit allocation:
+
+- SUPPORTED: 1.0
+- PARTIALLY SUPPORTED: 0.5
+- UNSUPPORTED: 0
+- WRONG PAGE / SECTION: 0
+
+Citation correctness score:
+
+5 × (Total citation credit / Total references audited)
+
+Citation scores may contain decimals.
+
+The same scoring convention must be applied to
+Irys, ChatGPT and Google Gemini.
+
+A wrong page or section is a citation failure.
+It does not automatically establish that the
+underlying factual statement is false.
+
+The evaluator must assess factual accuracy separately.
+
+For tasks that do not evaluate a particular criterion,
+record N/A rather than awarding zero.
+
+An overall task score must only be calculated after
+all applicable criteria have been evaluated.
+
+Any excluded criteria and the applicable weight
+must be documented.
