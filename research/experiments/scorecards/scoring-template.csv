@@ -3,7 +3,7 @@ IRYS-P01,,4.23,,,,N/A,,,"10 supported; 2 partial; 1 wrong page; 0 unsupported. C
 IRYS-P02,,4.69,,,,,,,Citation correctness only (4.69/5); other dimensions and weighted total pending.
 IRYS-P03,,5.00,,,,,,,Citation correctness only (5.00/5); 12/12 supported; two completeness gaps noted; other dimensions and weighted total pending.
 IRYS-P04,,5.00,,,,,,,Citation correctness only (5.00/5); 15/15 supported; committed in b662ae8; other dimensions and weighted total pending.
-IRYS-P05,,,,,,,,,
+IRYS-P05,,,,,,,,,"Reasoning audit complete: E01-E03 pass; E04 principal decision correct but omitted explicit check of other-scholarship/fee-reimbursement restriction; E05 and E06 pass. Citation score intentionally unassigned: inline Sources (9) and refs [1]-[9] present, but citations are not consistently attached to individual claims; copied output contains HTML spacing artifacts (&#x20;); side panels report 0 facts and 0 citations despite main-response references. Original PDFs not independently reopened for this audit. Complete claim-level and source-page verification before scoring."
 IRYS-P06,,,,,,,,,
 CHATGPT-P01,,,,,,,,,
 CHATGPT-P02,,,,,,,,,
